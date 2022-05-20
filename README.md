@@ -7,8 +7,8 @@ annotations_creators:
 language_creators:
 - found
 licenses:
-- cc-by-sa-3-0
-- gpl-3-0
+- cc-by-sa-3.0
+- gpl-3.0
 multilinguality:
 - monolingual
 pretty_name: FEVER
