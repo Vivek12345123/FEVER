@@ -18,8 +18,9 @@ source_datasets:
 - extended|wikipedia
 task_categories:
 - text-classification
-task_ids:
-- text-classification-other-knowledge-verification
+task_ids: []
+tags:
+- knowledge-verification
 ---
 
 # Dataset Card for "fever"
