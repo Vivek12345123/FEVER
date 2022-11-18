@@ -39,24 +39,24 @@ dataset_info:
   - name: evidence_sentence_id
     dtype: int32
   splits:
-  - name: labelled_dev
-    num_bytes: 3643157
-    num_examples: 37566
-  - name: paper_dev
-    num_bytes: 1821489
-    num_examples: 18999
-  - name: paper_test
-    num_bytes: 1821668
-    num_examples: 18567
   - name: train
     num_bytes: 29591412
     num_examples: 311431
+  - name: labelled_dev
+    num_bytes: 3643157
+    num_examples: 37566
   - name: unlabelled_dev
     num_bytes: 1548965
     num_examples: 19998
   - name: unlabelled_test
     num_bytes: 1617002
     num_examples: 19998
+  - name: paper_dev
+    num_bytes: 1821489
+    num_examples: 18999
+  - name: paper_test
+    num_bytes: 1821668
+    num_examples: 18567
   download_size: 44853972
   dataset_size: 40043693
 - config_name: v2.0
