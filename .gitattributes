@@ -31,3 +31,4 @@ v1.0/unlabelled_dev/index.duckdb filter=lfs diff=lfs merge=lfs -text
 v1.0/unlabelled_test/index.duckdb filter=lfs diff=lfs merge=lfs -text
 v1.0/paper_dev/index.duckdb filter=lfs diff=lfs merge=lfs -text
 v1.0/paper_test/index.duckdb filter=lfs diff=lfs merge=lfs -text
+v2.0/validation/index.duckdb filter=lfs diff=lfs merge=lfs -text
