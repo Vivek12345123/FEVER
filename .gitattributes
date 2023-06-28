@@ -29,3 +29,4 @@ v1.0/train/index.duckdb filter=lfs diff=lfs merge=lfs -text
 v1.0/labelled_dev/index.duckdb filter=lfs diff=lfs merge=lfs -text
 v1.0/unlabelled_dev/index.duckdb filter=lfs diff=lfs merge=lfs -text
 v1.0/unlabelled_test/index.duckdb filter=lfs diff=lfs merge=lfs -text
+v1.0/paper_dev/index.duckdb filter=lfs diff=lfs merge=lfs -text
