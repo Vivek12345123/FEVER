@@ -1,6 +1,8 @@
 ---
 language:
 - en
+- tr
+- ar
 paperswithcode_id: fever
 annotations_creators:
 - crowdsourced
@@ -11,7 +13,7 @@ license:
 - gpl-3.0
 multilinguality:
 - monolingual
-pretty_name: FEVER
+pretty_name: 'ReactKick '
 size_categories:
 - 100K<n<1M
 source_datasets:
@@ -21,6 +23,8 @@ task_categories:
 task_ids: []
 tags:
 - knowledge-verification
+- art
+- code
 dataset_info:
 - config_name: v1.0
   features:
